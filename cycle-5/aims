@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Registration Form</title>
+</head>
+<body style="font-family: Arial, sans-serif; background-color: #f4f4f4; padding: 20px;">
+
+    <form action="#" method="post" enctype="multipart/form-data">
+        <table border="1" cellpadding="10" cellspacing="0" align="center" bgcolor="#ffffff" style="border-collapse: collapse; border-color: #cccccc; width: 650px;">
+            
+            <!-- Header Section -->
+            <tr bgcolor="#4CAF50" style="color: white; text-align: center;">
+                <th colspan="2">
+                    <h2>Student Registration Form</h2>
+                </th>
+            </tr>
+
+            <!-- Personal Information -->
+            <tr>
+                <td width="35%"><label for="fullname">Full Name:</label></td>
+                <td><input type="text" id="fullname" name="fullname" placeholder="Enter full name" required></td>
+            </tr>
+
+            <tr>
+                <td><label>Gender:</label></td>
+                <td>
+                    <input type="radio" id="male" name="gender" value="Male" required> <label for="male">Male</label>
+                    <input type="radio" id="female" name="gender" value="Female"> <label for="female">Female</label>
+                    <input type="radio" id="other" name="gender" value="Other"> <label for="other">Other</label>
+                </td>
+            </tr>
+
+            <tr>
+                <td><label for="dob">Date of Birth:</label></td>
+                <td><input type="date" id="dob" name="dob" required></td>
+            </tr>
+
+            <!-- Contact Details -->
+            <tr>
+                <td><label for="email">Email Address:</label></td>
+                <td><input type="email" id="email" name="email" placeholder="example@mail.com" required></td>
+            </tr>
+
+            <tr>
+                <td><label for="phone">Phone Number:</label></td>
+                <td><input type="tel" id="phone" name="phone" placeholder="10-digit number" required></td>
+            </tr>
+
+            <!-- Address Section -->
+            <tr>
+                <td><label for="address">Address:</label></td>
+                <td>
+                    <textarea id="address" name="address" rows="3" cols="30" placeholder="Enter your full address" required></textarea>
+                </td>
+            </tr>
+
+            <tr>
+                <td><label for="city">City:</label></td>
+                <td>
+                    <select id="city" name="city" required>
+                        <option value="">-- Choose a City --</option>
+                        <option value="Kollam">Kollam</option>
+                        <option value="Idukki">Idukki</option>
+                        <option value="Kottayam">Kottayam</option>
+                        <option value="Wayanad">Wayanad</option>
+                    </select>
+                </td>
+            </tr>
+
+            <!-- Academic Qualification -->
+            <tr>
+                <td><label for="qualification">Academic Qualification:</label></td>
+                <td>
+                    <select id="qualification" name="qualification" required>
+                        <option value="">-- Select Highest Qualification --</option>
+                        <option value="SSLC/10th">SSLC / 10th</option>
+                        <option value="Higher Secondary/12th">Higher Secondary / 12th</option>
+                        <option value="Diploma">Diploma</option>
+                        <option value="Graduate">Graduation</option>
+                    </select>
+                </td>
+            </tr>
+
+            <!-- Course Selection -->
+            <tr>
+                <td><label for="course">Course Applied For:</label></td>
+                <td>
+                    <select id="course" name="course" required>
+                        <option value="">-- Select Course --</option>
+                        <option value="BTech">B.Tech</option>
+                        <option value="BSc">B.Sc</option>
+                        <option value="BCA">B.CA</option>
+                        <option value="MSc">M.Sc</option>
+                    </select>
+                </td>
+            </tr>
+
+            <!-- Date of Transfer Certificate -->
+            <tr>
+                <td><label for="tc_date">Date of Transfer Certificate (TC):</label></td>
+                <td><input type="date" id="tc_date" name="tc_date" required></td>
+            </tr>
+
+            <!-- File Upload -->
+            <tr>
+                <td><label for="tc_file">Upload TC / Certificates:</label></td>
+                <td><input type="file" id="tc_file" name="tc_file" required></td>
+            </tr>
+
+            <!-- Password Entry -->
+            <tr>
+                <td><label for="password">Create Password:</label></td>
+                <td><input type="password" id="password" name="password" placeholder="Enter password" required></td>
+            </tr>
+
+            <!-- Action Buttons -->
+            <tr align="center" bgcolor="#f9f9f9">
+                <td colspan="2">
+                    <input type="submit" value="Submit Form" style="padding: 8px 16px; background-color: #4CAF50; color: white; border: none; cursor: pointer;">
+                    &nbsp;&nbsp;
+                    <input type="reset" value="Reset Form" style="padding: 8px 16px; background-color: #f44336; color: white; border: none; cursor: pointer;">
+                </td>
+            </tr>
+
+        </table>
+    </form>
+
+</body>
+</html>

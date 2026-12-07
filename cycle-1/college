@@ -1,0 +1,99 @@
+<!DOCTYPE HTML>
+<html>
+<head>
+	<title>CEC</title>
+</head>
+	<body style="font-family:Roboto,san-serif;line-height:1.6;max-width:1200px;margin:0 auto;padding:20px;#fffff">
+	<h1 style="text-align:center;border-bottom:2px solid #fffff;padding-bottom:2px;color:black">College of Engineering Chengannur</h1> 
+	<hr>
+	<marquee behaviour="scroll" direction="left" scrollamount="3" style="background color=#f8f9f9;padding:15px;margin:20px;boarder-left:4px solid #333;font-size:16px">
+	Vision:To emerge as an institution of excellence that imparts knowledge through education, learning, and research for the inclusive development of society. An alternate vision focuses on creating confident and skilled engineering pioneers of tomorrow.
+	<br>Mission:CEC's mission focuses on imparting technology-driven engineering education for societal development (M1), fostering professional success and critical thinking (M2), and instilling social values and entrepreneurial skills in students (M3).
+	</marquee>
+	
+	<h2> <center> About Us </center> </h2>
+	<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhyTgeoIUU2ecgLpkNSSnj8sWDN3QhNQFpQZaZblP99Q&s=10" style="width:100%">
+	<p>The College of Engineering Chengannur, an institution of excellence in the domain of technical education, was established in the year 1993, with a vision to create engineers having the drive, skill, and confidence to become the pioneers of tomorrow. The college functions with the highest order of discipline so that all students are trained to excel in highly professional environments.
+<br>
+The college was set up under the auspices of the Institute of Human Resources and Development (IHRD) and is recognized by the All India Council for Technical Education (AICTE), New Delhi. It is affiliated to APJ Abdul Kalam Technological University (KTU).</p>
+	
+	<h2>  COURSES OFFERED </h2>
+	<p>Entrance Exam: Candidates must appear for and qualify in the KEAM Exam (Kerala Engineering Architecture Medical) conducted by the Commissioner for Entrance Examinations (CEE), Kerala. 
+	Centralised Allotment Process (CAP): Qualified students must register online and submit their college options via the CEE Kerala Portal. Seats are allocated based on your KEAM rank, category reservations, and choice preferences.
+	Spot Admissions: Any vacant seats left after the final rounds of CAP counselling are filled through institutional Spot Admissions organized directly by CEC.
+	
+	
+	State Merit (SM) Quota (50% of seats): Allotment is done via CEE Kerala entirely based on the KEAM rank list.
+	Management Quota (35% of seats): Also filled through the Centralised Allotment Process (CAP) by CEE based on merit.
+	NRI Quota (15% of seats): Reserved for Non-Resident Indians, with selections handled directly by the IHRD.</p>
+	  <h2><center>Courses offered</center></h2>
+  <table border = "1"
+   cellpadding = "10">
+   <style>
+  th {
+    background-color: #27BBF5;
+    color: white;             
+  }
+</style>
+
+
+   <tr>
+     <th>Courses </th>
+     <th>Specialization</th>
+     <th>Number of seats available</th>
+   </tr>
+   <tr>
+     <td rowspan="4">B.Tech</td>
+     <td>Computer Science & Engineering (CSE)</td>
+     <td>60</td>
+   </tr>
+   <tr>
+     
+     <td>Electronics & Communication Engineering (ECE)</td>
+     <td>60</td>
+   </tr>
+   <tr>
+     
+     <td>Electrical & Electronics Engineering (EEE)</td>
+     <td>60</td>
+   </tr>
+   <tr>
+     
+     <td>Computer Science & Engineering (Artificial Intelligence & Machine Learning)</td>
+     <td>60</td>
+   </tr>
+   <tr>
+     <td rowspan="2">M.Tech</td>
+     <td>VLSI & Embedded Systems</td>
+     <td>12</td>
+   </tr><tr>
+     
+     <td>Image Processing</td>
+     <td>12</td>
+   </tr><tr>
+     <td>MCA</td>
+     <td>Master of Computer Applications</td>
+     <td>60</td>
+   </tr>
+   </table>
+<h3>Contact Us</h3>
+	<b>Address:</b> College of Engineering Chengannur
+Chengannur P.O.
+Alapuzha District
+Kerala<br>
+<b>PIN:</b> 689121<br>
+<b>Phone number:</b>+91-479- 2455125 (Reception)+91-479-2454125 (Office)+91-479-2456046 (Principal)<br>
+<b>Email:</b>principal@ceconline.edu<br>
+<b>Timing:</b>Mon — Sat: 9AM — 5PM
+<p>
+	<a href="https://ceconline.edu/">
+	
+	website</p>	</a>
+	
+	
+	
+	
+	
+	
+</body>
+</html>

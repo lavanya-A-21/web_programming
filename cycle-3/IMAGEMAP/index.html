@@ -1,0 +1,41 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Sense Organs Image Map</title>
+</head>
+<body style="font-family: Arial, sans-serif; text-align: center; padding: 30px;">
+
+<h2>Click on different areas of the image.</h2>
+
+<!-- Image Map -->
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7FN4FufAzvChRouWPWLXFgDEDnAUse483BcsahLmD_sr0AEG7M-nG71sm&s=10" usemap="#mymap" width="600" height="400" alt="Sense Organs Map">
+
+<map name="mymap">
+
+
+
+<area shape="rect" coords="50,50,200,150" href="eyes.html" alt="Eyes" onclick="showInfo('Navigating to Eyes page...');">
+
+
+<area shape="circle" coords="300,150,70" href="ears.html" alt="Ears" onclick="showInfo('Navigating to Ears page...');">
+
+
+<area shape="poly" coords="400,250,500,180,570,250" href="nose.html" alt="Nose" onclick="showInfo('Navigating to Nose page...');">
+
+
+<area shape="rect" coords="200,250,350,350" href="tongue.html" alt="Tongue" onclick="showInfo('Navigating to Tongue page...');">
+
+</map>
+
+<h3 style="margin-top: 30px;">Information</h3>
+<p id="info" style="color: #555;">Click a mapped area to open its page.</p>
+
+<script>
+function showInfo(message){
+  document.getElementById("info").innerHTML = message;
+}
+</script>
+
+</body>
+</html>

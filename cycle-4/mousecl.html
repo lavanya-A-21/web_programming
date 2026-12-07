@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+ <title>mouse click</title>
+</head>
+<body>
+<button id="colorBtn">Change background Color </button>
+ <script>
+
+
+	let btn = document.getElementById("colorBtn");
+	
+	btn.addEventListener("click",function() {
+	document.body.style.backgroundColor="red";
+	});
+	
+	btn.addEventListener("dblclick",function(){
+	document.body.style.backgroundColor="green";
+	console.log("clicked!!");
+	});
+ </script>
+
+
+</body>
+</html>
